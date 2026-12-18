@@ -1,0 +1,6 @@
+{
+  "name": "Archimedes' Principle, Buoyancy & Floating-Sinking Studio",
+  "description": "Interactive high-contrast scientific physics simulation studio exploring Archimedes' Principle, buoyant force conditions, hollow ship hulls, submarine ballast control, and the melting ice paradox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
